@@ -1,0 +1,3 @@
+*.sv linguist-language=SystemVerilog
+*.s  linguist-language=Assembly
+*.bak linguist-vendored
